@@ -12,7 +12,7 @@ router.register("items", ItemViewSet, basename="item")
 
 
 def health(request):
-    return JsonResponse({"status": "ok", "user": str(request.user)})
+    return JsonResponse({"status": "ok"})
 
 
 urlpatterns = [
